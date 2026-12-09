@@ -11,7 +11,7 @@
     "test:types": "tsc --noEmit"
   },
   "dependencies": {
-    "@solidjs/web": "^2.0.4",
+    "@solidjs/web": "^2.0.5",
     "solid-js": "^2.0.4"
   },
   "devDependencies": {
