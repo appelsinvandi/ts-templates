@@ -14,7 +14,7 @@
   },
   "devDependencies": {
     "@tsconfig/recommended": "^1.0.14",
-    "rimraf": "^6.1.4",
+    "rimraf": "^6.1.5",
     "typescript": "^7.0.2"
   }
 }
