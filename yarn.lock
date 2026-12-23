@@ -1015,16 +1015,16 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@solidjs/web@npm:^2.0.5":
-  version: 2.0.5
-  resolution: "@solidjs/web@npm:2.0.5"
+"@solidjs/web@npm:^2.0.6":
+  version: 2.0.6
+  resolution: "@solidjs/web@npm:2.0.6"
   dependencies:
     csstype: "npm:^3.1.0"
     seroval: "npm:^1.8.0"
     seroval-plugins: "npm:^1.8.0"
   peerDependencies:
-    solid-js: ^2.0.5
-  checksum: 10c0/7f13157d11d9b33dfe58a67c6a0a8c6250c385212a8f6fe416ef44ac154def321bcdf5f0ce02a4f155d7fddebde1c5058f0532bddeef37bb1f89cb62c65d67de
+    solid-js: ^2.0.6
+  checksum: 10c0/d3586e8489615ff5f5d3a3d2e1dab3bcbfdb7a9ed2a4cfade0fe71fbc4cdb1d42084ce001bbe79e53830804de3fa09dee6514c3661310b3fc9fdbb47a8f1e01c
   languageName: node
   linkType: hard
 
@@ -4058,7 +4058,7 @@ __metadata:
   resolution: "solid-js-vite@workspace:apps/solid-js-vite"
   dependencies:
     "@solidjs/vite-plugin": "npm:^3.0.1"
-    "@solidjs/web": "npm:^2.0.5"
+    "@solidjs/web": "npm:^2.0.6"
     "@total-typescript/ts-reset": "npm:^0.6.1"
     "@tsconfig/recommended": "npm:^1.0.14"
     "@types/node": "npm:^22.20.8"
